@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Революційний рух. Початок XX століття — Червоний Оскіл</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<aside class="sidebar">
+  <div class="sidebar-header">
+    <a href="index.html" class="site-title">ЧЕРВОНИЙ ОСКІЛ</a>
+    <div class="site-subtitle">Історичний нарис</div>
+  </div>
+  <nav><div class="nav-section">Зміст</div>
+<a href="index.html"><span class="num">⌂</span>Головна</a>
+<a href="01.html"><span class="num">01</span>Загальний опис та природні умови</a>
+<a href="02.html"><span class="num">02</span>Заснування та розвиток фортеці</a>
+<a href="03.html"><span class="num">03</span>Повстання та епідемії. XVIII–XIX ст.</a>
+<a href="04.html" class="active"><span class="num">04</span>Революційний рух. Початок XX ст.</a>
+<a href="05.html"><span class="num">05</span>Революція та громадянська війна</a>
+<a href="06.html"><span class="num">06</span>Боротьба з денікінцями. 1919 рік</a>
+<a href="07.html"><span class="num">07</span>Відбудова та НЕП. 1920-ті роки</a>
+<a href="08.html"><span class="num">08</span>Колективізація та кооперація</a>
+<a href="09.html"><span class="num">09</span>Колгоспне будівництво та ВВВ</a>
+<a href="10.html"><span class="num">10</span>Повоєнна відбудова. 1945–1950-ті</a>
+<a href="11.html"><span class="num">11</span>Укрупнення колгоспів. 1950–1960-ті</a>
+<a href="12.html"><span class="num">12</span>Розвиток господарства. 1958–1965</a>
+<a href="13.html"><span class="num">13</span>Соціальний розвиток та культура</a>
+<a href="14.html"><span class="num">14</span>Інфраструктура та культурне життя</a></nav>
+  <div class="sidebar-footer">Сторінки 552–565<br>Ізюмський район, Харківщина</div>
+</aside>
+<main class="main">
+  <div class="topbar">
+      <span class="breadcrumb">Червоний Оскіл — Історичний нарис</span>
+      <span class="page-label">Стор. 555</span>
+    </div>
+  <article class="article">
+    <div class="chapter-label">Розділ 555</div>
+    <h1 class="section-title">Революційний рух. Початок XX століття</h1>
+    <hr class="title-rule">
+    
+<p>Молодь слободи ходила на заробітки до Таганрога, Бердянська, Маріуполя, наймалась у матроси або вантажниками. Під час косовиці багато селян йшло на Дон та Кубань косити чужі хліба. Дівчата йшли в найми на Катеринославщину у поміщицькі економії. Пізніше селяни почали ходити на заробітки в Донбас.</p>
+<p>Великий вплив на трудящих сіл мали робітники заводів і шахт Донбасу, підприємств Харківської губернії. Саме від них селяни довідувались про революційні події в країні. Багато жителів Цареборисова, які працювали на шахтах і заводах, мали зв'язки з робітничими організаціями і брали активну участь у революційній боротьбі.</p>
+<p>1 травня 1906 року П. К. Скринка, О. І. Бриль, Ф. С. Федоренченко, Д. І. Лагота прийшли до Цареборисова і організували мітинг. Того ж дня вони провели збори сільської молоді, а 2 травня виступили на волосній сходці з революційними промовами. Всі присутні підтримали шахтарів, і волосна сходка швидко перетворилась на демонстрацію.</p>
+<p>За столипінської реакції за участь у революційній боротьбі було заарештовано і ув'язнено в Бахмутську тюрму П. М. Постільняка та О. І. Бриля. Та ні засилання, ні тюрми, ні що інше не могло придушити гострого невдоволення та революційного руху народних мас.</p>
+<p>Світова війна ще більше погіршила важке становище трудящих. Основна маса населення була неписьменною. Працювала одна початкова трикласна школа, в якій навчались переважно діти куркулів і торговців. У селі був лише один фельдшер. Трудящі Цареборисова радісно зустріли звістку про падіння самодержавства. На площі в селі наприкінці лютого 1917 року було проведено мітинг, де з промовою виступили підпільники-революціонери.</p>
+<div class="footnotes">
+<p>¹ ЦДІА УРСР, ф. 336, оп. 1, спр. 491, арк. 12.</p>
+<p>² Газ. «Соціалістичне життя», 2 липня 1958 р.</p>
+</div>
+    <nav class="page-nav"><a href="03.html" class="prev">Повстання та епідемії. XVIII–XIX ст.</a><a href="05.html" class="next">Революція та громадянська війна</a></nav>
+  </article>
+</main>
+<button class="menu-toggle" aria-label="Меню">☰</button>
+<script>
+  const toggle = document.querySelector('.menu-toggle');
+  const sidebar = document.querySelector('.sidebar');
+  if(toggle) toggle.addEventListener('click', () => sidebar.classList.toggle('open'));
+  // highlight active
+  document.querySelectorAll('.sidebar nav a').forEach(a => {
+    if(a.getAttribute('href') === location.pathname.split('/').pop())
+      a.classList.add('active');
+  });
+</script>
+</body>
+</html>
